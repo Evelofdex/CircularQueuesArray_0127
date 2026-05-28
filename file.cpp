@@ -47,6 +47,17 @@ class Queues{
             return;
         }
         cout << "\nThe element deleted from the queue is: " << queue_array[FRONT] << "\n";
+
+        if(FRONT == REAR){
+            FRONT = -1;
+            REAR -1;
+        } else {
+            // jika elemen yang diahapus berada di posisi terahir array, balik ke awal array
+            if (FRONT == max -1)
+                FRONT = 0;
+            else
+                FRONT = FRONT + 1;
+        }
     }
 };
 
